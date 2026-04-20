@@ -1,19 +1,17 @@
  //package: berbeda, bukan subclass - class main
 
-    import base.Produk; //import class Produk dari package elektronik
+    // import base.Produk; //import class Produk dari package elektronik
+    import base.elektronik; //import class elektronik dari package elektronik
+    import base.makanan; //import class makanan dari package elektronik
 
 public class Main {
     public static void main(String[] args) {
-       Produk p = new Produk("Laptop", 5000, 100);
+        elektronik e = new elektronik("mesin cuci", 10000, 5, 1);
+        e.setGaransi(12);
+        e.displayInfo();
 
-       System.out.println(p.getNama());
-       System.out.println(p.getHarga());
-       p.setHarga(20000);
-       p.setStock(150);
-       System.out.println(p.getNama());
-       System.out.println(p.getHarga());
-       System.out.println(p.getNama());
-       System.out.println(p.getStock());
+        makanan m = new makanan("indomie", 5000, 5, 12);
+        m.setExpired(24);
+        m.displayInfo();
     }
-   
 }

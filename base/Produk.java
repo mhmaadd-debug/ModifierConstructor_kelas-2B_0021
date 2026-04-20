@@ -10,7 +10,7 @@ public class Produk {
         this.nama = nama;
         this.harga = harga;
         this.stock = stock;
-}
+    }
     public double getHarga(){
         return harga;
     }
@@ -27,10 +27,10 @@ public class Produk {
         this.stock = stock;
     }
 
-//     public void displayInfo() {
-//         System.out.println("Produk: " + nama);
-//         System.out.println("Harga: " + harga);
-//         System.out.println("Stok: " + stock);
-//         System.out.println("-----------------------");
-// } 
+    public void displayInfo() {
+        System.out.println("Produk: " + nama);
+        System.out.println("Harga: " + harga);
+        System.out.println("Stok: " + stock);
+        System.out.println("-----------------------");
+} 
  }
