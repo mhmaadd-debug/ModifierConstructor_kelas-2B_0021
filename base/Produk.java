@@ -26,11 +26,25 @@ public class Produk {
     public void setStock(int stock){
         this.stock = stock;
     }
-
+    public double hitungTotalHarga(int jumlah) {
+        return harga * jumlah;
+    } 
+    public void beli(int jumlahBeli) {
+        if (jumlahBeli <= 0) {
+            System.out.println("jumlah beli harus lebih dari 0!");
+            return;
+        }
+        if (jumlahBeli > stock) {
+            System.out.println("stock " + nama + "tidak cukup! tersisa: " + stock);
+            return;
+        } 
+        stock -= jumlahBeli;
+        
+    }
     public void displayInfo() {
         System.out.println("Produk: " + nama);
         System.out.println("Harga: " + harga);
         System.out.println("Stok: " + stock);
         System.out.println("-----------------------");
-} 
+}
  }
